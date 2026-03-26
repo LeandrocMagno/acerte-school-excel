@@ -1,0 +1,14 @@
+node_modules/
+
+# Excel temporary/lock files
+~$*.xlsm
+~$*.xlsx
+
+# Temporary artifacts
+_tmp*
+*.tmp
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
